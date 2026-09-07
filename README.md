@@ -15,8 +15,8 @@
 #### Social Media
 
 [![bilibili](https://img.shields.io/badge/艾了个拉-FB7299.svg?style=for-the-badge&logo=Bilibili&logoColor=white)](https://space.bilibili.com/22807093)
-[![Twitter](https://img.shields.io/badge/@otomadhero-1DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/otomadhero)
-[![YouTube](https://img.shields.io/youtube/channel/subscribers/UCvVsWQ357LsgFwQfFh8kckg?color=ff0000&label=@otomadhero&logo=YouTube&style=for-the-badge&labelColor=ff0000)](https://www.youtube.com/@otomadhero)
+[![Twitter](https://img.shields.io/badge/@otomadhero-1DA1F2.svg?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/otomadhero)
+[![YouTube](https://img.shields.io/badge/@otomadhero-FF0000.svg?logo=YouTube&style=for-the-badge&logoColor=white)](https://www.youtube.com/@otomadhero)
 
 <details>
   <summary>Tech Stack</summary>
@@ -36,7 +36,7 @@
 
   [![MBP1](https://img.shields.io/badge/Macbook_Pro_16--inch_M4_Max-000000?style=flat-square&logo=Apple&logoColor=white)](https://support.apple.com/en-us/121554)
   [![MBP0](https://img.shields.io/badge/Macbook_Pro_14--inch_M2_Pro-000000?style=flat-square&logo=Apple&logoColor=white)](https://support.apple.com/kb/SP889)
-  [![macOS](https://img.shields.io/badge/Tahoe-000000?style=flat-square&logo=macOS&logoColor=white)](https://www.apple.com/macos/tahoe/)
+  [![macOS](https://img.shields.io/badge/Golden%20Gate-000000?style=flat-square&logo=macOS&logoColor=white)](https://www.apple.com/os/macos/)
   
   ##### Desktop PC
   
@@ -66,6 +66,6 @@
 
   ##### iPhone
   
-  [![iOS 26](https://img.shields.io/badge/26-000000?style=flat-square&logo=iOS&logoColor=ffffff)](https://www.apple.com/ios/)
+  [![iOS 27](https://img.shields.io/badge/26-000000?style=flat-square&logo=iOS&logoColor=ffffff)](https://www.apple.com/ios/)
   [![iPhone 17](https://img.shields.io/badge/iPhone_17-000000?style=flat-square&logo=Apple&logoColor=white)](https://www.apple.com/iphone-17/)
 </details>
