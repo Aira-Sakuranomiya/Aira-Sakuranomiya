@@ -66,6 +66,6 @@
 
   ##### iPhone
   
-  [![iOS 27](https://img.shields.io/badge/26-000000?style=flat-square&logo=iOS&logoColor=ffffff)](https://www.apple.com/ios/)
+  [![iOS 27](https://img.shields.io/badge/27-000000?style=flat-square&logo=iOS&logoColor=ffffff)](https://www.apple.com/ios/)
   [![iPhone 17](https://img.shields.io/badge/iPhone_17-000000?style=flat-square&logo=Apple&logoColor=white)](https://www.apple.com/iphone-17/)
 </details>
